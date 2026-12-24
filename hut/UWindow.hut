@@ -92,6 +92,8 @@ ConfirmClearListTitle="Erősítse meg a lejátszási lista törlését"
 ConfirmClearListText="Törli a lejátszási listát?"
 ; EN: BadIndexStr="Failed to remove: Bad remove index."
 BadIndexStr="Nem sikerült eltávolítani: Rossz az index eltávolítása."
+; EN: AddAllStr="Added all musics to the list."
+AddAllStr="Az összes zenét hozzáadtam a listához."
 
 [AdminGUIClientWindow]
 ; EN: PlayersListTxt="Clients List"
@@ -146,6 +148,7 @@ SectionHint="A kezdeti zenei szakasz beállítása (0 - 254)"
 MusicStoppedText="A zenelejátszót leállították."
 ; EN: PlayTrackHint="Play track"
 PlayTrackHint="Zeneszám lejátszása"
+; EN: StopTrackHint="Stop track"
 StopTrackHint="Stop track"
 ; EN: PriorTrackHint="Prior track"
 PriorTrackHint="Korábbi pálya"
@@ -225,8 +228,7 @@ WindowTitle="Helyezze be a kézi tiltást"
 GettingBanListText="A temp-banlist lekérése a szerverről, ha nem történik semmi, akkor előfordulhat, hogy nem jelentkezik be rendszergazdaként (vagy a temp-tiltások nincsenek a szerveren)."
 
 [FontStyle]
-; EN: SmallFont=UWindowFonts.Tahoma10
-SmallFont=10. UWindowFonts.Tahoma10
+SmallFont=UWindowFonts.Tahoma10
 SmallFontBold=UWindowFonts.TahomaB10
 MedFont=UWindowFonts.Tahoma20
 MedFontBold=UWindowFonts.TahomaB20
@@ -250,3 +252,4 @@ RestartText="Újrakezd"
 [WindowConsole]
 ; EN: WarningMessage="Something is creating script warnings..."
 WarningMessage="Valami szkript figyelmeztetéseket hoz létre..."
+

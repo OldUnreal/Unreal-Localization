@@ -1,6 +1,5 @@
 ﻿[public]
-; EN: Object=(Name=UWindow.UWindowWin95LookAndFeel,Class=Class,MetaClass=UWindow.UWindowLookAndFeel,Description="Win 95")
-Object=(Name=UWindow.UWindowWin95LookAndFeel,Class=Class,MetaClass=UWindow.UWindowLookAndFeel,Description="95に勝つ")
+Object=(Name=UWindow.UWindowWin95LookAndFeel,Class=Class,MetaClass=UWindow.UWindowLookAndFeel,Description="Win 95")
 
 [UWindowMessageBoxCW]
 ; EN: YesText="Yes"
@@ -93,6 +92,8 @@ ConfirmClearListTitle="プレイリストのクリアを確認する"
 ConfirmClearListText="プレイリストをクリアしますか？"
 ; EN: BadIndexStr="Failed to remove: Bad remove index."
 BadIndexStr="削除に失敗しました：インデックスの削除が正しくありません。"
+; EN: AddAllStr="Added all musics to the list."
+AddAllStr="すべての楽曲をリストに追加しました。"
 
 [AdminGUIClientWindow]
 ; EN: PlayersListTxt="Clients List"
@@ -251,3 +252,4 @@ RestartText="再起動"
 [WindowConsole]
 ; EN: WarningMessage="Something is creating script warnings..."
 WarningMessage="何かがスクリプト警告を作成しています..."
+

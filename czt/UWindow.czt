@@ -1,5 +1,4 @@
 ﻿[public]
-; EN: Object=(Name=UWindow.UWindowWin95LookAndFeel,Class=Class,MetaClass=UWindow.UWindowLookAndFeel,Description="Win 95")
 Object=(Name=UWindow.UWindowWin95LookAndFeel,Class=Class,MetaClass=UWindow.UWindowLookAndFeel,Description="Win 95")
 
 [UWindowMessageBoxCW]
@@ -93,6 +92,8 @@ ConfirmClearListTitle="Potvrďte vymazání seznamu skladeb"
 ConfirmClearListText="Chcete vymazat seznam skladeb?"
 ; EN: BadIndexStr="Failed to remove: Bad remove index."
 BadIndexStr="Odebrání se nezdařilo: Špatný index odebrání."
+; EN: AddAllStr="Added all musics to the list."
+AddAllStr="Přidána veškerá hudba do seznamu."
 
 [AdminGUIClientWindow]
 ; EN: PlayersListTxt="Clients List"
@@ -251,3 +252,4 @@ RestartText="Restartujte"
 [WindowConsole]
 ; EN: WarningMessage="Something is creating script warnings..."
 WarningMessage="Něco vytváří varování skriptu..."
+

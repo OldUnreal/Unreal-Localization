@@ -1,12 +1,12 @@
 ﻿[public]
-; EN: Object=(Name=UWindow.UWindowWin95LookAndFeel,Class=Class,MetaClass=UWindow.UWindowLookAndFeel,Description="Win 95")
-Object=(Name=UWindow.UWindowWin95LookAndFeel,Class=Class,MetaClass=UWindow.UWindowLookAndFeel,Description="Vinn 95")
+Object=(Name=UWindow.UWindowWin95LookAndFeel,Class=Class,MetaClass=UWindow.UWindowLookAndFeel,Description="Win 95")
 
 [UWindowMessageBoxCW]
 ; EN: YesText="Yes"
 YesText="Ja"
 ; EN: NoText="No"
 NoText="Nej"
+; EN: OKText="OK"
 OKText="OK"
 ; EN: CancelText="Cancel"
 CancelText="Avbryt"
@@ -24,6 +24,7 @@ CloseText="Stänga"
 CancelText="Avbryt"
 
 [UWindowSmallOKButton]
+; EN: OKText="OK"
 OKText="OK"
 
 [UWindowConsoleClientWindow]
@@ -91,6 +92,8 @@ ConfirmClearListTitle="Bekräfta att du har rensat spellistan"
 ConfirmClearListText="Vill du rensa spellistan?"
 ; EN: BadIndexStr="Failed to remove: Bad remove index."
 BadIndexStr="Det gick inte att ta bort: Dåligt borttagningsindex."
+; EN: AddAllStr="Added all musics to the list."
+AddAllStr="Lade till all musik i listan."
 
 [AdminGUIClientWindow]
 ; EN: PlayersListTxt="Clients List"
@@ -249,3 +252,4 @@ RestartText="Omstart"
 [WindowConsole]
 ; EN: WarningMessage="Something is creating script warnings..."
 WarningMessage="Något skapar skriptvarningar..."
+
